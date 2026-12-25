@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Govher Sapardurdyyeva UX work</title>
+<meta name="claude:search" content="A UX and UI design portfolio with five case studies: a campus scooter app, library staff screens, a data breach checker, a desktop planner with a cat, and a coffee shop community app. Each shows screens, role and design decisions. Dark green page with mint headings, by Govher Sapardurdyyeva.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wdth,wght@75..100,700..800&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>
+/* Same palette and typefaces as govher-s.github.io/govher */
+:root{color-scheme:dark;--page:#10221b;--deep:#0b1813;--block:#354024;--brass:#889063;--bone:#efe9da;--mint:#b5d3a8;--muted:#b3b6a8;--line:rgba(239,233,218,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--page);color:var(--bone);font:400 17px/1.6 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure,ul{margin:0}ul{padding:0;list-style:none}img{display:block;max-width:100%;height:auto}
+h1,h2{font-family:'Bricolage Grotesque','Arial Narrow',sans-serif;font-stretch:75%;font-weight:800;color:var(--mint);line-height:1;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,64px)}h3{font-size:19px;font-weight:600;line-height:1.35}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+figcaption{font-size:14px;line-height:1.45;color:var(--muted);margin-top:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:14px;font-size:16px}
+.top b{margin-right:auto;font-weight:600}.top a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.top a:hover{text-decoration:underline}
+.hero{overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:36px 0}
+.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:.93}
+.hero p{max-width:34em;margin-top:22px;font-size:19px}
+.fan{position:relative;height:clamp(330px,42vw,500px)}
+.fan img{position:absolute;border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.fan .a{width:201px;left:4%;top:12%;transform:rotate(-7deg)}
+.fan .b{width:222px;left:50%;top:3%;transform:translateX(-50%);z-index:2}
+.fan .c{width:201px;right:4%;top:14%;transform:rotate(7deg)}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr);gap:10px}.fan{height:330px;max-width:560px;width:100%;margin-inline:auto}}
+@media(max-width:480px){.fan .a,.fan .c{width:150px}.fan .b{width:172px}.fan{height:290px}.fan .a{left:-4%}.fan .c{right:-4%}}
+</style>
+<header class="in top"><b>Govher Sapardurdyyeva</b>
+<a href="#mango">manGO</a><a href="#nook">The Nook</a><a href="#jaguard">JaGuard</a><a href="#kisa">Kisa</a><a href="#kags">KAG’S Coffee</a><a href="#contact">Contact</a></header>
+<section class="hero"><div class="in">
+<div><h1>My UX and UI design work</h1>
+<p>I’m a computer science senior at South Dakota State University with a background in architecture and 3D design. Here are five projects, from first screens to working software.</p></div>
+<div class="fan">
+<img class="a" src="img/m1-login.png" width="201" height="437" alt="manGO login screen in orange and cream">
+<img class="b" src="img/s-main.webp" width="760" height="1360" alt="Kisa planner showing a week calendar, a task list and a calico cat">
+<img class="c" src="img/k-splash.png" width="236" height="512" alt="KAG’S Coffee and Bagels welcome screen with a cat holding a cup">
+</div></div></section>
+
+<style>
+.case{padding-block:clamp(52px,7vw,96px)}.case+.case{border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.head p{font-size:20px;line-height:1.5;margin-top:16px;max-width:32em}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;font-size:16px}dt{color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:44px}.why p{margin-top:6px;color:var(--muted)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.go a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid var(--brass);border-radius:99px;text-decoration:none;font-weight:500}.go a:hover{background:var(--brass);color:var(--deep)}
+.row{display:flex;gap:22px;overflow-x:auto;padding-bottom:12px;margin-top:22px}.row figure{flex:none}.row img{border-radius:14px}
+.lab{margin-top:44px}
+@media(max-width:820px){.head,.why{grid-template-columns:minmax(0,1fr)}}
+.m1 figure{width:201px}.m2 figure{width:206px}
+</style>
+<main>
+<section class="case" id="mango"><div class="in">
+<div class="head"><div><h2>manGO</h2><p>An Android app for renting scooters and bikes around the SDSU campus: find one on the map, book it, pay and unlock.</p></div>
+<dl><dt>Role</dt><dd>Lead designer and developer</dd><dt>Team</dt><dd>Class team, UX/UI course</dd><dt>When</dt><dd>Jan to May 2026</dd><dt>Tools</dt><dd>Figma, Illustrator, Flutter</dd></dl></div>
+<h3 class="lab">Version 1: the look</h3>
+<div class="row m1" tabindex="0" role="group" aria-label="manGO version 1 screens">
+<figure><img src="img/m1-login.png" width="201" height="437" alt="Login screen with the manGO scooter logo"><figcaption>Login</figcaption></figure>
+<figure><img src="img/m1-map.png" width="201" height="437" alt="Campus map with scooter pins"><figcaption>Scooters on the campus map</figcaption></figure>
+<figure><img src="img/m1-profile.png" width="201" height="437" alt="Profile with miles and rides"><figcaption>Profile with miles and rides</figcaption></figure>
+<figure><img src="img/m1-pay.png" width="201" height="437" alt="List of payment methods"><figcaption>Payment methods</figcaption></figure>
+</div>
+<h3 class="lab">Version 2: the whole ride, in grayscale wireframes</h3>
+<div class="row m2" tabindex="0" role="group" aria-label="manGO version 2 booking flow">
+<figure><img src="img/m2-map.png" width="247" height="494" alt="Map with a central scan button and labelled tabs"><figcaption>Find a scooter, or scan one</figcaption></figure>
+<figure><img src="img/m2-schedule.png" width="247" height="494" alt="Form for pickup and drop-off place, date and time"><figcaption>Schedule the ride</figcaption></figure>
+<figure><img src="img/m2-pay.png" width="247" height="494" alt="Payment methods under a four-step progress bar"><figcaption>Choose how to pay</figcaption></figure>
+<figure><img src="img/m2-summary.png" width="247" height="494" alt="Order summary with subtotal, tax and total"><figcaption>Check the total</figcaption></figure>
+<figure><img src="img/m2-done.png" width="247" height="494" alt="Payment successful, with an unlock button"><figcaption>Unlock and go</figcaption></figure>
+</div>
+<div class="why"><div><h3>Scanning moved to the center</h3><p>Version 2 puts the scan button in the middle of the tab bar, and every tab has a label as well as an icon.</p></div>
+<div><h3>Built around campus accounts</h3><p>Students can sign in with their SDSU account and pay with My Jacks Card. Visitors can continue as a guest.</p></div>
+<div><h3>Progress you can see</h3><p>Place, date, payment and confirmation sit in one step bar, so riders know how much is left.</p></div></div>
+<div class="go"><a href="https://www.figma.com/proto/PdAk2KcjWZr8WTs2SbHGlE/manGO?node-id=7-3&amp;p=f&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=7%3A3">Version 1 prototype</a><a href="https://www.figma.com/design/lMl8pR0jhcceuXcAXzftN5/manGo_rev01?node-id=63-863">Version 2 in Figma</a></div>
+</div></section>
+
+<style>
+#nook{background:#fff3e3;color:#15201a;--mint:#2f6b4a;--muted:#4f5c54;--line:rgba(47,107,74,.35);--brass:#2f6b4a}
+#nook .go a:hover{color:#fff}
+.nk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}.nk figure:first-child{grid-column:1/-1}
+.nk img{width:100%;border-radius:12px;border:1px solid var(--line)}
+@media(max-width:620px){.nk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="case" id="nook"><div class="in">
+<div class="head"><div><h2>The Nook</h2><p>Staff screens for a library: find a book, look up a member, and check loans out and in from one desk.</p></div>
+<dl><dt>Role</dt><dd>Frontend developer</dd><dt>Team</dt><dd>Team project, software architecture class</dd><dt>When</dt><dd>Oct to Dec 2026</dd><dt>Tools</dt><dd>React, Vite, JavaScript</dd></dl></div>
+<div class="nk"><figure><img src="img/n-loans.webp" width="1600" height="900" alt="Loans screen with a check-out panel on the left and a check-in panel on the right"><figcaption>Loans: check out and check in, side by side</figcaption></figure>
+<figure><img src="img/n-catalog.webp" width="1600" height="900" alt="Catalog table with copies, status and holds"><figcaption>Catalog with copies, status and holds</figcaption></figure>
+<figure><img src="img/n-members.webp" width="1600" height="900" alt="Members table with books out, next due date and status"><figcaption>Members, books out and due dates</figcaption></figure>
+<figure><img src="img/n-addmember.webp" width="1600" height="900" alt="Add member form with a live library card preview"><figcaption>New member, with a card preview</figcaption></figure></div>
+<div class="why"><div><h3>One desk, one screen</h3><p>Borrowing and returning happen at the same counter, so staff can do both without changing pages.</p></div>
+<div><h3>Problems show up early</h3><p>A book on hold for someone else is flagged as soon as it is scanned, before the checkout is finished.</p></div>
+<div><h3>Status you can scan</h3><p>Every list uses the same labeled pills: green for fine, yellow for a heads-up, red for a problem.</p></div></div>
+</div></section>
+
+<style>
+#jaguard{background:var(--deep)}
+.jg{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(0,1fr);gap:22px;margin-top:40px;align-items:start}
+.jg img{width:100%;border-radius:12px;border:1px solid var(--line)}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}.two img{width:100%;border-radius:12px;border:1px solid var(--line)}
+@media(max-width:620px){.jg,.two{grid-template-columns:minmax(0,1fr)}.jg figure+figure{max-width:300px}}
+</style>
+<section class="case" id="jaguard"><div class="in">
+<div class="head"><div><h2>JaGuard</h2><p>A web app that checks whether your email or username has turned up in a data breach, and tells you what to do about it.</p></div>
+<dl><dt>Role</dt><dd>Concept, branding, UI design and frontend</dd><dt>Team</dt><dd>Software engineering class team</dd><dt>When</dt><dd>Sept 2025 to May 2026</dd><dt>Tools</dt><dd>Figma, Illustrator, React, Vite</dd></dl></div>
+<div class="jg"><figure><img src="img/j-results.webp" width="1500" height="723" alt="Results page: 1000 breaches found, risk rated critical, with a list of exposed sites"><figcaption>Results: the count, the risk and the next step in one card, with the full list below</figcaption></figure>
+<figure><img src="img/j-chat.webp" width="395" height="511" alt="Chat window with the Pawla assistant"><figcaption>Pawla, the help chatbot</figcaption></figure></div>
+<div class="two"><figure><img src="img/j-home.webp" width="1500" height="725" alt="Home page with one search field"><figcaption>Home: one field, no account needed</figcaption></figure>
+<figure><img src="img/j-profile.webp" width="1500" height="876" alt="Empty breach stats page with a jaguar cub holding a magnifying glass"><figcaption>An empty dashboard that explains itself</figcaption></figure></div>
+<div class="why"><div><h3>Answer first</h3><p>Anyone can search as a guest. Signing up comes after the result, once there is a reason to.</p></div>
+<div><h3>Risk in plain words</h3><p>Color, a score and a written label say the same thing, so the result never depends on color alone.</p></div>
+<div><h3>A friendlier security tool</h3><p>I named it and drew the identity around a jaguar, so a worrying topic has a calmer face.</p></div></div>
+<div class="go"><a href="https://drive.google.com/file/d/1unquAns7hww024H6IAErE3n7VQJxIaFM/view">Watch the demo</a><a href="https://govher-s.github.io/portfolio_gov/jaguard/Jaguard_RD.pdf">Requirements document</a></div>
+</div></section>
+
+<style>
+#kisa{background:#f4f2ee;color:#1c1c1a;--muted:#5a5a53;--mint:#d63f12;--line:rgba(0,0,0,.14)}
+.ks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:28px;margin-top:40px;align-items:start}
+.ks>figure>img{width:100%;max-width:340px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.14)}.al{display:grid;gap:22px}.al img{width:100%;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.1)}.al .ic{width:104px;box-shadow:none}
+@media(max-width:760px){.ks{grid-template-columns:repeat(2,minmax(0,1fr))}.al{grid-column:1/-1}}
+</style>
+<section class="case" id="kisa"><div class="in">
+<div class="head"><div><h2>Kisa</h2><p>A desktop planner with a cat who notices your deadlines. She is happy when you keep up and mad when tasks go overdue.</p></div>
+<dl><dt>Role</dt><dd>Full-stack developer</dd><dt>Team</dt><dd>Class project</dd><dt>When</dt><dd>Since Sept 2026</dd><dt>Tools</dt><dd>Java, JavaFX</dd><dt>Status</dt><dd>Working app, tested on Linux</dd></dl></div>
+<div class="ks"><figure><img src="img/s-main.webp" width="760" height="1360" alt="Week calendar and colour-coded task list"><figcaption>The week, today’s tasks and Kisa’s mood in one window</figcaption></figure>
+<figure><img src="img/s-done.webp" width="760" height="1360" alt="Green message saying well done"><figcaption>Finishing a task gets a thank-you</figcaption></figure>
+<div class="al"><figure><img src="img/s-soon.webp" width="640" height="206" alt="Yellow alert: deadline coming up"><figcaption>30 minutes before a deadline</figcaption></figure>
+<figure><img src="img/s-late.webp" width="640" height="174" alt="Red alert: overdue"><figcaption>When a deadline passes</figcaption></figure>
+<figure><img class="ic" src="img/s-icon.png" width="512" height="512" alt="Kisa icon, a black cat with calendar squares"><figcaption>App icon: cat plus calendar</figcaption></figure></div></div>
+<div class="why"><div><h3>Reminders that reach you</h3><p>Alerts float above every other window, because a reminder inside a hidden app is easy to miss.</p></div>
+<div><h3>Priority at a glance</h3><p>Rows are red, yellow or green, with a flag, and overdue tasks also say so in words.</p></div>
+<div><h3>Mood as feedback</h3><p>One line about the cat sums up the whole list before you read it.</p></div></div>
+<div class="go"><a href="https://github.com/govher-s/Kisa">Code on GitHub</a></div>
+</div></section>
+
+<style>#kags{background:#4a2d26;--mint:#f3d9c4;--muted:#dcc7bb;--brass:#dcb79d;--deep:#2b1712}.kg figure{width:206px}</style>
+<section class="case" id="kags"><div class="in">
+<div class="head"><div><h2>KAG’S Coffee and Bagels</h2><p>A coffee shop app that is part menu, part community board: share your order, join a group, RSVP to an event.</p></div>
+<dl><dt>Role</dt><dd>UX and UI designer, developer</dd><dt>Team</dt><dd>Class project, UX/UI course</dd><dt>When</dt><dd>Spring 2026</dd><dt>Tools</dt><dd>Figma, React</dd><dt>Status</dt><dd>Clickable prototype</dd></dl></div>
+<div class="row kg" tabindex="0" role="group" aria-label="KAG’S Coffee screens">
+<figure><img src="img/k-splash.png" width="236" height="512" alt="Welcome screen with the cat logo"><figcaption>Welcome</figcaption></figure>
+<figure><img src="img/k-signin.png" width="236" height="512" alt="Sign-in screen"><figcaption>Sign in</figcaption></figure>
+<figure><img src="img/k-groups.png" width="236" height="512" alt="Groups to join and recent messages"><figcaption>Groups and messages</figcaption></figure>
+<figure><img src="img/k-post.png" width="236" height="512" alt="New post screen"><figcaption>New post</figcaption></figure>
+<figure><img src="img/k-saved.png" width="236" height="512" alt="Grid of saved photos"><figcaption>Saved posts</figcaption></figure>
+</div>
+<div class="why"><div><h3>Orders worth sharing</h3><p>Posts can carry the order behind them, and a “Get order details” button shows what was in it.</p></div>
+<div><h3>Regulars find each other</h3><p>Groups and events sit beside the menu, for game nights and meetups at the shop.</p></div>
+<div><h3>One warm palette</h3><p>Coffee browns mark the actions and leave the photos to bring the color.</p></div></div>
+<div class="go"><a href="https://www.figma.com/proto/MxW7du3RnkpVFTsTNdkMU3/KAG-S-Coffee?node-id=102-38&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A2">Open the prototype</a></div>
+</div></section>
+</main>
+
+<style>.end{padding-block:clamp(48px,7vw,88px)}</style>
+<footer class="end" id="contact"><div class="in"><h2>Get in touch</h2>
+<div class="go"><a href="mailto:gs.govher@gmail.com">gs.govher@gmail.com</a><a href="https://www.linkedin.com/in/govher-sapardurdyyeva-701a96201/">LinkedIn</a><a href="https://github.com/govher-s">GitHub</a><a href="https://govher-s.github.io/govher/">Full portfolio</a><a href="https://govher-s.github.io/portfolio_gov/">Artistic portfolio</a></div>
+</div></footer>
+</body>
+</html>
